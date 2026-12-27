@@ -1,5 +1,3 @@
-tap 'homebrew/bundle'
-
 brew 'age'
 brew 'antidote' # https://antidote.sh
 brew 'bat' # https://github.com/sharkdp/bat
@@ -31,7 +29,6 @@ brew 'telnet'
 brew 'tesseract-lang' # Allow German for OCRmyPDF
 brew 'tree'
 brew 'whisper-cpp'
-brew 'wifi-password'
 brew 'wget'
 brew 'zoxide'
 brew 'zsh'
@@ -42,10 +39,6 @@ cask 'font-courier-new'
 cask 'ngrok'
 cask 'temurin'
 
-# https://github.com/ksdme/ut
-tap 'ksdme/tap'
-brew 'ut'
-
 # https://github.com/yt-dlp/yt-dlp
 tap 'yt-dlp/taps'
 brew 'yt-dlp'
@@ -54,6 +47,5 @@ brew 'yt-dlp'
 tap 'colindean/fonts-nonfree'
 cask 'font-microsoft-office'
 
-# https://github.com/oven-sh/homebrew-bun
-tap 'oven-sh/bun'
-brew 'bun'
+# fonts
+cast 'font-jetbrains-mono-nerd-font'

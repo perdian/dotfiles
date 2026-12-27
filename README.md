@@ -51,7 +51,7 @@ Make sure Homebrew is installed and available in your PATH.
 
 ```shell
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-/opt/homebrew/bin/brew install coreutils git direnv antigen curl fzf
+/opt/homebrew/bin/brew install coreutils git direnv antigen curl fzf antidote
 ```
 
 #### Install the dotfiles
